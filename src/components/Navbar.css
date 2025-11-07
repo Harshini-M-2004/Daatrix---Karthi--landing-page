@@ -1,0 +1,93 @@
+/* Global Reset */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar Container */
+.navbar-container {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f9fafb; /* light neutral bg like in your image */
+  padding: 0 60px;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0 auto;
+  z-index: 1000;
+  border: none;
+  border-radius: 0;
+  box-shadow: none; /* ✅ removed the box look */
+}
+
+/* Left section (logo + text) */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logo styling */
+.navbar-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Text beside logo */
+.navbar-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Title (Datrix™) */
+.navbar-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #003366;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Subtitle */
+.navbar-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Right side button */
+.navbar-button {
+  background-color: #f7931e;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 14px;
+  border: none;
+  outline: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.navbar-button:hover {
+  background-color: #e67e00;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .navbar-button {
+    width: 100%;
+  }
+}

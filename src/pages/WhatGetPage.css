@@ -1,0 +1,117 @@
+/* 💎 WHAT YOU GET PAGE (unique prefix: wgp-) */
+
+.wgp-container {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  padding: 10px 10px;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.wgp-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.wgp-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.wgp-card {
+  background-color: #fffbe6;
+  border: 2px solid #ffe58f;
+  border-radius: 14px;
+  width: 65%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 35px 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.wgp-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  font-size: 1rem;
+}
+
+.wgp-price {
+  font-weight: 600;
+}
+
+.wgp-divider {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.wgp-total {
+  text-align: center;
+}
+
+.wgp-highlight {
+  color: #ff9900;
+}
+
+.wgp-bonus {
+  background-color: #e6fff2;
+  border-left: 6px solid #00b96b;
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.wgp-bonus-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 768px) {
+  .wgp-card {
+    width: 90%;
+    padding: 25px 18px;
+  }
+
+  .wgp-title {
+    font-size: 1.8rem;
+  }
+
+  .wgp-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wgp-container {
+    padding: 40px 10px;
+  }
+
+  .wgp-title {
+    font-size: 1.5rem;
+  }
+
+  .wgp-item {
+    font-size: 0.95rem;
+  }
+}
+
+/* ✨ Scroll Animation */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animate-on-scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}

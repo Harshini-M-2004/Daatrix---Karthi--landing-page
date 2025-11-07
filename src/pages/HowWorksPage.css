@@ -1,0 +1,131 @@
+/* ================================
+   HOW IT WORKS SECTION STYLES
+================================ */
+.howitworks-section {
+  text-align: center;
+  padding: 30px 20px;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------- Header ---------- */
+.howitworks-header {
+  margin-bottom: 60px;
+}
+
+.howitworks-badge {
+  display: inline-block;
+  background-color: #d8f3dc;
+  color: #0b7a51;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.howitworks-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 10px;
+}
+
+.howitworks-subtitle {
+  font-size: 16px;
+  color: #5f6b7a;
+}
+
+/* ---------- Steps ---------- */
+.howitworks-steps {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Each Step */
+.howitworks-step {
+  position: relative;
+  text-align: center;
+  flex: 1 1 200px;
+}
+
+/* Circle Number */
+.step-circle {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #26a67a, #3b70d1); /* lighter tone */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Arrow Between Circles */
+.step-arrow {
+  position: absolute;
+  top: 30px; /* vertically centered */
+  right: -35px; /* shorter distance between circles */
+  color: #1aa36b;
+  font-size: 22px;
+}
+
+.step-arrow svg {
+  stroke-width: 2;
+}
+
+/* Text Below Each Step */
+.step-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 10px;
+}
+
+.step-content p {
+  color: #5f6b7a;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .howitworks-steps {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .howitworks-step {
+    max-width: 100%;
+  }
+
+  .step-arrow {
+    display: none;
+  }
+}
+
+/* ================================
+   Scroll Animation - Slide from Left to Right
+================================ */
+.howitworks-step {
+  opacity: 0;
+  transform: translateX(-80px);
+  transition: all 0.8s ease-out;
+}
+
+.howitworks-step.animate-slide-in {
+  opacity: 1;
+  transform: translateX(0);
+}

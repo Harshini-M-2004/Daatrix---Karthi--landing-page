@@ -1,0 +1,103 @@
+.footer-section {
+  background-color: #2d4472; /* matches your screenshot blue */
+  color: #ffffff;
+  padding: 60px 40px 20px 40px;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left section */
+.footer-left {
+  flex: 1;
+  min-width: 200px;
+  text-align: left;
+}
+
+.footer-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.footer-tagline {
+  color: #e5e7eb;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Middle section */
+.footer-middle {
+  flex: 2;
+  min-width: 300px;
+  text-align: left;
+}
+
+.footer-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.footer-description {
+  font-size: 15px;
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+/* Right section */
+.footer-right {
+  flex: 1;
+  min-width: 220px;
+  text-align: left;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+}
+
+.footer-list li {
+  color: #d1fae5;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.footer-icon {
+  color: #10b981;
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* Divider line */
+.footer-divider {
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-left,
+  .footer-middle,
+  .footer-right {
+    width: 100%;
+  }
+}

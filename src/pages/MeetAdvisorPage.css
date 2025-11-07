@@ -1,0 +1,105 @@
+.advisor-section {
+  background-color: #f3f9f8;
+  padding: 80px 20px;
+  font-family: "Inter", sans-serif;
+}
+
+.advisor-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.advisor-image img {
+  width: 500px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  object-fit: cover;
+}
+
+.advisor-content {
+  flex: 1;
+  min-width: 320px;
+}
+
+.advisor-badge {
+  display: inline-block;
+  background-color: #fbbf24;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.advisor-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 10px;
+}
+
+.advisor-description {
+  font-size: 16px;
+  color: #334155;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.advisor-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+}
+
+.advisor-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #374151;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.advisor-icon {
+  font-size: 18px;
+  color: #1f7a63;
+  margin-top: 2px;
+}
+
+.advisor-quote {
+  border: 1.5px solid #1f7a63;
+  border-radius: 8px;
+  padding: 18px 22px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.6;
+  box-shadow: 0 2px 8px rgba(31, 122, 99, 0.08);
+  margin-left: -5px;
+  padding-top: 20px;
+}
+
+@media (max-width: 992px) {
+  .advisor-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .advisor-content {
+    text-align: left;
+    max-width: 600px;
+  }
+
+  .advisor-quote {
+    text-align: left;
+  }
+}

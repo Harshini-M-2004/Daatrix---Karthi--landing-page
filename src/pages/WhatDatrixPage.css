@@ -1,0 +1,119 @@
+/* Container Section */
+.whatDatrix-section {
+  width: 100%;
+  padding: 60px 20px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.whatDatrix-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Left content */
+.whatDatrix-content {
+  flex: 1 1 480px;
+}
+
+.whatDatrix-badge {
+  background-color: #dfffe4;
+  color: #00883a;
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.whatDatrix-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #101010;
+}
+
+.whatDatrix-description {
+  font-size: 1.05rem;
+  color: #333;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.whatDatrix-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.whatDatrix-list li {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #222;
+}
+
+/* Right side image and card */
+.whatDatrix-imageWrapper {
+  position: relative;
+  flex: 1 1 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.whatDatrix-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Price card overlay */
+.whatDatrix-priceCard {
+  position: absolute;
+  bottom: -20px;
+  left: 20px;
+  background-color: #f8a21f;
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.whatDatrix-price {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.whatDatrix-priceText {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .whatDatrix-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .whatDatrix-imageWrapper {
+    margin-top: 30px;
+  }
+
+  .whatDatrix-priceCard {
+    position: static;
+    display: inline-block;
+    margin-top: 15px;
+  }
+}

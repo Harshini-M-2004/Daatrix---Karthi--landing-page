@@ -1,0 +1,341 @@
+/* General Styling for the entire SECTION */
+.datrix-form-section-container {
+  /* REMOVED min-height: 100vh */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* REDUCED padding, especially top and bottom, to act as a section */
+  padding: 80px 20px; 
+  box-sizing: border-box;
+  background: linear-gradient(to right, #4CAF50, #2196F3, #673AB7); /* Gradient background */
+  color: #fff;
+  font-family: Arial, sans-serif;
+  width: 100%; /* Take full width of its container */
+}
+
+/* Header Content (common for both states) */
+.datrix-form-header-content {
+  text-align: center;
+  max-width: 850px; /* REDUCED max-width */
+  width: 100%;
+}
+
+.datrix-form-title {
+  font-size: 2.5em; /* REDUCED font size */
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.datrix-form-subtitle {
+  font-size: 1.15em; /* REDUCED font size */
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* Features List */
+.datrix-form-features {
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* REDUCED gap */
+  margin-bottom: 35px; /* REDUCED margin */
+  flex-wrap: wrap; 
+}
+
+.datrix-form-feature-item {
+  display: flex;
+  align-items: center;
+  font-size: 1.05em; /* REDUCED font size */
+  opacity: 0.95;
+}
+
+/* Simple icon placeholders - you can replace with actual icons or SVGs */
+.datrix-form-icon-report::before,
+.datrix-form-icon-consultation::before,
+.datrix-form-icon-roadmap::before,
+.datrix-package-check-icon::before {
+  content: '✓'; /* Example checkmark, replace with actual icon */
+  margin-right: 8px;
+  font-size: 1.2em;
+  color: #FFC107; /* Accent color */
+}
+
+/* Start Assessment Button (Image 1 state) */
+.datrix-form-start-button {
+  background-color: #FF9800; /* Orange color */
+  color: white;
+  padding: 15px 35px; /* REDUCED padding */
+  font-size: 1.2em; /* REDUCED font size */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 25px; /* REDUCED margin */
+}
+
+.datrix-form-start-button:hover {
+  background-color: #F57C00; /* Darker orange on hover */
+  transform: translateY(-2px);
+}
+
+/* Form Card (Image 2 state) */
+.datrix-form-card {
+  background-color: #fff; /* Solid white background for the form area */
+  color: #333;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 750px; /* REDUCED max-width */
+  margin-top: 25px; /* REDUCED margin */
+  text-align: left;
+  overflow: hidden; /* To keep rounded corners with the header */
+}
+
+/* NEW: Header for the form card (green part) */
+.datrix-form-card-header {
+  background-color: #008080; /* Teal/Green color from image */
+  padding: 25px 35px; /* REDUCED padding */
+  color: white;
+}
+
+.datrix-form-card-title {
+  font-size: 1.8em; /* REDUCED font size */
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+.datrix-form-card-subtitle {
+  font-size: 1em; /* REDUCED font size */
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Form Layout (white part) */
+.datrix-assessment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* REDUCED gap */
+  padding: 35px; /* REDUCED padding */
+}
+
+.datrix-form-row {
+  display: flex;
+  gap: 20px; /* REDUCED gap */
+  width: 100%;
+}
+
+.datrix-form-group {
+  flex: 1; /* Each group takes equal space */
+  display: flex;
+  flex-direction: column;
+}
+
+.datrix-form-label {
+  font-size: 0.9em; /* REDUCED font size */
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #444;
+}
+
+.datrix-form-input,
+.datrix-form-select,
+.datrix-form-textarea {
+  width: 100%;
+  padding: 10px 12px; /* REDUCED padding */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95em; /* REDUCED font size */
+  color: #333;
+  box-sizing: border-box; 
+  background-color: #f9f9f9;
+}
+
+.datrix-form-input:focus,
+.datrix-form-select:focus,
+.datrix-form-textarea:focus {
+  border-color: #007BFF;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.datrix-form-textarea {
+  min-height: 100px;
+  resize: vertical; /* Allow vertical resizing */
+}
+
+.datrix-full-width {
+  width: 100%;
+}
+
+/* Assessment Package Section */
+.datrix-assessment-package {
+  background-color: #f0f8ff; /* Light blue background for package */
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px; /* REDUCED padding */
+  margin-top: 15px; /* REDUCED margin */
+}
+
+.datrix-package-title {
+  font-size: 1.2em; /* REDUCED font size */
+  color: #0056b3;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.datrix-package-price {
+  font-size: 1.6em; /* REDUCED font size */
+  font-weight: bold;
+  color: #28a745; /* Green for price */
+  margin-bottom: 15px;
+}
+
+.datrix-package-features-list {
+  list-style: none; /* Remove default bullet points */
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.datrix-package-features-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.95em; /* REDUCED font size */
+  color: #555;
+}
+
+.datrix-package-check-icon::before {
+  content: '✓';
+  color: #28a745; /* Green checkmark */
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+/* Submit Button */
+.datrix-submit-booking-button {
+  background-color: #FF9800; /* Orange color */
+  color: white;
+  padding: 12px 25px; /* REDUCED padding */
+  font-size: 1.1em; /* REDUCED font size */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: bold;
+  width: 100%; /* Full width */
+  margin-top: 20px; /* REDUCED margin */
+}
+
+.datrix-submit-booking-button:hover {
+  background-color: #F57C00;
+  transform: translateY(-2px);
+}
+
+/* Disclaimer text */
+.datrix-form-disclaimer {
+  font-size: 0.8em; /* REDUCED font size */
+  color: #777;
+  margin: 20px 35px 30px 35px; /* Added horizontal margin to match form padding */
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Footer Info (common for both states) */
+.datrix-form-footer-info {
+  margin-top: 30px; /* REDUCED margin */
+  font-size: 0.9em; /* REDUCED font size */
+  opacity: 0.8;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .datrix-form-section-container {
+    padding: 60px 20px; /* Adjust section padding for tablets */
+  }
+
+  .datrix-form-title {
+    font-size: 2em;
+  }
+
+  .datrix-form-subtitle {
+    font-size: 1.1em;
+  }
+
+  .datrix-form-features {
+    flex-direction: column; /* Stack features vertically */
+    gap: 15px;
+  }
+
+  .datrix-form-start-button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+  }
+
+  .datrix-form-card {
+    padding: 0; /* Padding will be on the inner elements */
+  }
+  
+  .datrix-form-card-header {
+    padding: 20px 25px;
+  }
+
+  .datrix-assessment-form {
+    padding: 25px; /* Padding for the white part */
+  }
+
+  .datrix-form-card-title {
+    font-size: 1.5em;
+  }
+
+  .datrix-form-card-subtitle {
+    font-size: 0.95em;
+  }
+
+  .datrix-form-row {
+    flex-direction: column; /* Stack form fields vertically */
+    gap: 15px;
+  }
+
+  .datrix-submit-booking-button {
+    font-size: 1.1em;
+    padding: 12px 25px;
+  }
+
+  .datrix-form-disclaimer {
+    margin: 15px 25px 25px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .datrix-form-section-container {
+    padding: 40px 15px; /* Adjust section padding for mobile */
+  }
+
+  .datrix-form-title {
+    font-size: 1.8em;
+  }
+
+  .datrix-form-subtitle {
+    font-size: 1em;
+  }
+
+  .datrix-form-start-button {
+    font-size: 1.1em;
+    padding: 12px 25px;
+  }
+
+  .datrix-form-card-header {
+    padding: 20px;
+  }
+
+  .datrix-assessment-form {
+    padding: 20px;
+  }
+
+  .datrix-form-card-title {
+    font-size: 1.3em;
+  }
+}

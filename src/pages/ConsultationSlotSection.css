@@ -1,0 +1,97 @@
+.consultation-section {
+  background-color: #fff6f1; /* light peach background */
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.consultation-container {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.consultation-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.icon-circle {
+  width: 48px;
+  height: 48px;
+  background-color: #f34235; /* red circle */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.clock-icon {
+  font-size: 22px;
+  color: #fff;
+}
+
+.consultation-text h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1b1b1b;
+  margin: 0 0 5px 0;
+}
+
+.consultation-text p {
+  font-size: 1rem;
+  color: #4a4a4a;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.consultation-text .highlight {
+  color: #e53935;
+  font-weight: 600;
+}
+
+.consultation-right {
+  flex-shrink: 0;
+}
+
+.slot-button {
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.slot-button:hover {
+  background-color: #cc2e2a;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 768px) {
+  .consultation-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .consultation-left {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .consultation-right {
+    margin-top: 20px;
+  }
+}

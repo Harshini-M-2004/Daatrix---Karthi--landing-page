@@ -1,0 +1,156 @@
+.why-datrix-section {
+  padding: 40px 20px;
+  background-color: #f9fbff;
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+  color: #0d1b2a;
+}
+
+/* Header */
+.why-datrix-badge {
+  display: inline-block;
+  background-color: #e8f0fe;
+  color: #1a3d7c;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.why-datrix-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.why-datrix-subtitle {
+  color: #5f6b7a;
+  font-size: 16px;
+  margin-bottom: 50px;
+}
+
+/* Comparison Cards */
+.why-datrix-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  align-items: start;
+  max-width: 1000px;
+  margin: 0 auto 50px;
+}
+
+.comparison-card {
+  background-color: #fff;
+  border-radius: 12px;
+  text-align: left;
+  padding: 25px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.comparison-card.left {
+  border: 1.5px solid #e0e6ef;
+}
+
+.comparison-card.right {
+  border: 1.5px solid #3bb273;
+  background-color: #f8fefb;
+}
+
+/* Hover interaction */
+.comparison-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Animation trigger class */
+.show-card {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.9s ease-out;
+}
+
+.comparison-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.comparison-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.comparison-card li {
+  font-size: 15px;
+  color: #364150;
+  line-height: 1.6;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.cross {
+  color: #e74c3c;
+  font-weight: 700;
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.check {
+  color: #2ecc71;
+  font-weight: 700;
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.tm {
+  font-size: 13px;
+  vertical-align: super;
+}
+
+/* Highlight Box */
+.why-datrix-highlight {
+  background-color: #fff8f0;
+  border: 1.5px solid #f5c17b;
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.why-datrix-highlight h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 6px;
+}
+
+.why-datrix-highlight p {
+  font-size: 15px;
+  color: #5f6b7a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .why-datrix-title {
+    font-size: 26px;
+  }
+
+  .why-datrix-comparison {
+    gap: 15px;
+  }
+
+  .comparison-card {
+    padding: 20px;
+  }
+
+  .why-datrix-highlight {
+    padding: 20px;
+  }
+}

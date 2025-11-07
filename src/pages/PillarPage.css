@@ -1,0 +1,125 @@
+/* ================================
+   PILLARS SECTION STYLES
+================================ */
+.pillars-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f9fbff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ---------- Header ---------- */
+.pillars-header {
+  max-width: 800px;
+  margin: 0 auto 50px;
+}
+
+.pillars-badge {
+  display: inline-block;
+  background-color: #e8f0fe;
+  color: #1a3d7c;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.pillars-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 10px;
+}
+
+.pillars-subtitle {
+  color: #5f6b7a;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ---------- Grid ---------- */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- Card ---------- */
+.pillar-card {
+  background: #fff;
+  border: none;
+  border-top: 4px solid #1f3c88;
+  border-radius: 10px;
+  padding: 30px 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.pillar-card.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.6s ease-out;
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+  border-top-color: #2d4ba5;
+  box-shadow: 0 6px 15px rgba(45, 75, 165, 0.15);
+}
+
+/* ---------- Icon ---------- */
+.pillar-icon {
+  background-color: #f5f4f4;
+  color: #1f3c88;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(31, 60, 136, 0.1);
+}
+
+/* ---------- Text ---------- */
+.pillar-card h3 {
+  font-size: 18px;
+  color: #0d1b2a;
+  margin-bottom: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pillar-card p {
+  color: #5f6b7a;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .pillars-section {
+    padding: 50px 15px;
+  }
+
+  .pillars-title {
+    font-size: 24px;
+  }
+
+  .pillar-card {
+    padding: 25px 20px;
+  }
+
+  .pillar-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+}

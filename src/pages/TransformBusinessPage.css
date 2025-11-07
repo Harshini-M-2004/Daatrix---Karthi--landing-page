@@ -1,0 +1,127 @@
+/* 🌐 TRANSFORM YOUR BUSINESS PAGE (tbp = unique prefix) */
+
+.tbp-container {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.tbp-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.tbp-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.tbp-comparison {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Common card styles */
+.tbp-before,
+.tbp-after {
+  flex: 1 1 450px;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tbp-before:hover,
+.tbp-after:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Before Section */
+.tbp-before {
+  background-color: #ffeaea;
+  border: 2px solid #ff9b9b;
+}
+
+.tbp-before .tbp-section-title {
+  color: #c62828;
+}
+
+/* After Section */
+.tbp-after {
+  background-color: #e6fff0;
+  border: 2px solid #6fdc97;
+}
+
+.tbp-after .tbp-section-title {
+  color: #1b8c52;
+}
+
+/* Titles and Lists */
+.tbp-section-title {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.tbp-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #444;
+}
+
+.tbp-list li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .tbp-title {
+    font-size: 1.8rem;
+  }
+
+  .tbp-subtitle {
+    font-size: 1rem;
+  }
+
+  .tbp-before,
+  .tbp-after {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .tbp-container {
+    padding: 40px 10px;
+  }
+
+  .tbp-title {
+    font-size: 1.5rem;
+  }
+
+  .tbp-list li {
+    font-size: 0.95rem;
+  }
+}
+
+/* ✨ Animation styles */
+.tbp-card {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.tbp-card.tbp-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

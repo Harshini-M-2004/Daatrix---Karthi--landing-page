@@ -1,0 +1,99 @@
+/* HeroPage.css */
+.hero-container {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0px; /* to prevent overlap with fixed navbar */
+}
+
+/* Blue transparent overlay */
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(50, 86, 123, 0.75); /* deep blue tint */
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 100px;
+}
+
+/* Main content */
+.hero-content {
+  max-width: 700px;
+  color: white;
+}
+
+.hero-badge {
+  background-color: #16a34a; /* green */
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #e5e7eb;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.primary-btn {
+  background-color: #f7931e;
+  color: white;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.primary-btn:hover {
+  background-color: #e67e00;
+}
+
+.secondary-btn {
+  background-color: transparent;
+  color: white;
+  border: 1.5px solid #ffffff;
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-footer {
+  display: flex;
+  gap: 25px;
+  font-size: 15px;
+  color: #cbd5e1;
+}
